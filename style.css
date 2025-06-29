@@ -1,0 +1,253 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #003d34;
+  color: #000;
+}
+
+.container {
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #fff8f8;
+  flex-wrap: wrap;
+}
+
+.box1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #014a3e;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.main-section {
+  background-color: white;
+  padding: 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.heading {
+  position: absolute;
+  left: 2rem;
+  top: 9rem;
+  font-size: 8vw;
+  color: #014a3e;
+  font-weight: 700;
+  line-height: 0.85;
+  z-index: 0;
+  transform: scaleY(1.9);
+  display: inline-block;
+}
+
+.text-area {
+  max-width: 400px;
+  z-index: 1;
+  margin-left: auto;
+  padding-inline: 50px;
+}
+
+.text-area p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.text-area button {
+  background-color: #014a3e;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.scooter {
+  width: 100%;
+  max-width: 600px;
+  z-index: 999;
+  position: relative;
+  left: 22%;
+}
+
+.badge {
+  position: absolute;
+  left: 25%;
+  top: 43%;
+  transform: translate(-50%, -50%);
+  background: #bfff00;
+  height: 130px;
+  width: 130px;
+  padding: 1rem;
+  border-radius: 50%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #fff;
+  position: relative;
+  gap: 1rem;
+}
+
+.info-box {
+  flex: 1 1 150px;
+  text-align: center;
+  padding: 1rem;
+  min-width: 120px;
+}
+
+.info-box h4 {
+  margin-bottom: 0.5rem;
+  color: #014a3e;
+}
+
+/* 🔽 RESPONSIVE STYLES 🔽 */
+
+@media screen and (max-width: 1024px) {
+  .main-section {
+    flex-direction: column;
+    padding: 3rem 1.5rem;
+  }
+
+  .scooter {
+    left: 0;
+    top: 0;
+    max-width: 80%;
+    margin-top: 2rem;
+  }
+
+  .text-area {
+    margin-left: 0;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .heading {
+    font-size: 9vw;
+    left: 1rem;
+    top: 1rem;
+  }
+
+  .badge {
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .heading {
+    font-size: 4rem;
+    top: 1rem;
+    left: 1rem;
+  }
+
+  .badge {
+    height: 100px;
+    width: 100px;
+    font-size: 0.85rem;
+  }
+
+  .text-area p {
+    font-size: 0.9rem;
+  }
+
+  .text-area button {
+    font-size: 0.9rem;
+  }
+
+  .scooter {
+    max-width: 90%;
+    margin-top: 2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .heading {
+    font-size: 2.5rem;
+    top: 1rem;
+    left: 1rem;
+  }
+
+  .badge {
+    height: 80px;
+    width: 80px;
+    font-size: 0.75rem;
+  }
+
+  .text-area {
+    max-width: 100%;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .scooter {
+    max-width: 100%;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  nav ul {
+    gap: 0.5rem;
+  }
+}
